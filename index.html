@@ -1234,6 +1234,52 @@ a:focus-visible,select:focus-visible,[role=button]:focus-visible,[tabindex]:focu
 .tut-none{color:var(--muted);margin:18px 0}
 @media(max-width:560px){.tut-gov{padding:0}.tut-gcard{border-radius:0;border:0;width:100%;padding-top:env(safe-area-inset-top,0px)}.tut-card h2,.tut-ghd h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){.tut-ih i{transition:none}}
+.ex-spot .sp-stage{width:100%;max-width:640px}
+.sp-intro{max-width:62ch;color:var(--muted);margin:4px 0 14px}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.sp-tile{display:flex;flex-direction:column;gap:4px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;color:var(--ink);cursor:pointer;font:inherit}
+.sp-tile:hover,.sp-tile:focus-visible{border-color:var(--accent)}
+.sp-th{display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#f3efe6}
+.sp-th img{width:100%;height:100%;object-fit:contain;display:block}
+.sp-tile b{font-size:15.5px;margin-top:4px}
+.sp-src{font-size:12px;color:var(--muted);margin:8px 0 0}
+.sp-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.sp-head h3{margin:0;font-size:19px}.sp-head p{margin:0}
+.sp-grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:16px;align-items:start}
+@media(max-width:859px){.sp-grid2{grid-template-columns:1fr}}
+.sp-stage{position:relative;border-radius:12px;background:#f3efe6;border:1px solid var(--line);overflow:hidden}
+.sp-stage{--sp-mh:min(72vh,740px)}
+.ex-spot .sp-stage{--sp-mh:min(56vh,560px)}
+.sp-scroll{overflow:auto;max-height:min(74vh,760px);-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+@media(max-width:859px){.sp-scroll{max-height:min(60vh,125vw)}.sp-stage{--sp-mh:min(58vh,122vw)}}
+@media(max-width:560px){.sp-pin{width:23px;height:23px;font-size:11px;border-width:1.5px}.sp-pin.on{width:28px;height:28px;font-size:12.5px}}
+.sp-imgw{position:relative;margin:0 auto}
+#sptabs[hidden]{display:none}
+.sp-imgw img{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.sp-pin{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:999px;border:2px solid #fff;background:#0B7A82;color:#fff;font:700 12.5px/1 var(--f-body,system-ui);display:grid;place-items:center;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.45);padding:0}
+.sp-pin::after{content:"";position:absolute;inset:-9px;border-radius:999px}
+.sp-pin.on{background:#E8542B;width:34px;height:34px;font-size:14px;z-index:2;box-shadow:0 0 0 4px rgba(232,84,43,.35),0 1px 4px rgba(0,0,0,.45)}
+.sp-pin.q{background:#E8542B;width:36px;height:36px;font-size:17px;box-shadow:0 0 0 6px rgba(232,84,43,.3),0 1px 4px rgba(0,0,0,.45)}
+.sp-pin.q.ok{background:#1E8A4F;box-shadow:0 0 0 6px rgba(30,138,79,.3)}
+.sp-pin.q.bad{background:#C23030;box-shadow:0 0 0 6px rgba(194,48,48,.3)}
+@media(prefers-reduced-motion:no-preference){.sp-pin{transition:transform .15s,background .15s}}
+.sp-zoom{z-index:3}
+.sp-side{display:flex;flex-direction:column;gap:10px}
+.sp-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.sp-card h4{margin:2px 0 6px;font-size:18px}.sp-card p{margin:0 0 8px}
+.sp-start{max-width:520px}
+.sp-start .check{display:flex;gap:8px;align-items:center;margin:6px 0 12px}
+.sp-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.sp-list button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:1px solid transparent;border-radius:10px;padding:8px 10px;color:var(--ink);font:inherit;font-size:14.5px;cursor:pointer;min-height:40px}
+.sp-list button:hover,.sp-list button.on{background:var(--accent-soft);border-color:var(--accent)}
+.sp-n{flex:none;width:24px;height:24px;border-radius:999px;background:#0B7A82;color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+.sp-list button.on .sp-n{background:#E8542B}
+.sp-row{display:flex;flex-wrap:wrap;gap:8px}
+.sp-cnt{margin:0;font-size:13px}
+.sp-qbar{display:flex;gap:16px;justify-content:space-between;font-weight:600;margin:0 0 10px;font-size:14px}
+.sp-time{color:var(--hl)}
+.sp-qs{margin:0;font-size:16px}
+.sp-miss{margin:0 0 12px;padding-left:18px}.sp-miss li{margin:4px 0}
 </style>
 
 <div class="app">
@@ -1360,6 +1406,14 @@ a:focus-visible,select:focus-visible,[role=button]:focus-visible,[tabindex]:focu
     <div class="seg" id="mitabs"><button data-mi="tab" data-t="blood" class="on">Blood cells</button><button data-mi="tab" data-t="epi">Epithelia</button><button data-mi="tab" data-t="ct">Connective tissue</button><button data-mi="tab" data-t="mu">Muscle</button><button data-mi="tab" data-t="meth">Stains and microscope</button><button data-mi="tab" data-t="quiz">Quiz</button></div>
   </div>
   <div id="mibody"></div>
+</div>
+<div id="sp" class="bl" hidden role="dialog" aria-label="Spotter lab">
+  <div class="bl-top">
+    <button class="btn ghost small" data-sp="close">&larr; Back</button>
+    <h2>Spotter lab</h2>
+    <div class="seg" id="sptabs" hidden><button data-sp="mode" data-m="learn" class="on">Learn</button><button data-sp="mode" data-m="test">Test me</button><button data-sp="mode" data-m="spot">Spotter</button></div>
+  </div>
+  <div id="spbody"></div>
 </div>
 <div id="fc" class="bl" hidden role="dialog" aria-label="Flashcards">
   <div class="bl-top">
@@ -3553,6 +3607,7 @@ function v3LayAct(a,b){
     case 'lop':{var k2=b.dataset.k,cur=V3.op[k2]!=null?V3.op[k2]:1,seq=[1,.6,.3],i=seq.indexOf(cur);i=i<0?0:(i+1)%seq.length;V3.op[k2]=seq[i];v3Sync();v3Paint();break}
     case 'pre':v3SetLayers(V3PRE[parseInt(b.dataset.i,10)][1]);break;
     case 'mlab':v3Close();if(typeof mlOpen==='function')mlOpen();break;
+    case 'spot':v3Close();spOpen(b.dataset.s);break;
     case 'tier':{var ti=+b.dataset.i;RM.tiers[ti]=RM.tiers[ti]?0:1;if(!RM.tiers[0]&&!RM.tiers[1]&&!RM.tiers[2])RM.tiers[ti]=1;v3Paint();break}
     case 'att':rmAttToggle();break;
     case 'attall':rmAttAll();break;
@@ -3575,6 +3630,151 @@ function v3LayAct(a,b){
     case 'findgo':v3FindGo(b.dataset.id,b.dataset.ly);break;
   }
 }
+/* ---------- Spotter lab (Dec 2026): real-looking specimens with pins ----------
+   Images: Gray's Anatomy (1918) plates, drawn from dissected specimens, public domain.
+   Pins are placed where Sobotta's own labels point, then checked against Gray's (1918).
+   x and y are percentages of the image's width and height. */
+var SP_SPEC=[{"id":"heart-ant","n":"Heart, front","view":"Sternocostal surface","img":"spimg/heart_ant.webp","bg":"#efebd6","imgL":"spimg/heart_ant_l.webp","w":982,"h":785,"src":"Gray, <i>Anatomy of the Human Body</i> (1918), fig. 492, &ldquo;Sternocostal surface of heart&rdquo;. Public domain. Printed labels removed for Test me and Spotter.","links":["hrt-ra","hrt-rv","hrt-lv","hrt-la","hrt-valves","hrt-cardiacveins","hrt-papillary"],"pins":[{"id":"p0","n":"Superior vena cava","x":13.01,"y":8.79,"tip":"The big vein entering the top of the right atrium, on the heart’s right side (the left of the picture). Blue in this plate."},{"id":"p1","n":"Ascending aorta","x":35.98,"y":12.53,"tip":"Rises from the left ventricle between the pulmonary trunk and the superior vena cava. Cut short here."},{"id":"p2","n":"Pulmonary trunk","x":46.98,"y":13.14,"tip":"Leaves the right ventricle in front and to the left of the aorta, then splits into the right and left pulmonary arteries."},{"id":"p3","n":"Right auricle","x":24.43,"y":15.28,"tip":"A small ear-shaped pouch of the right atrium that wraps round the root of the aorta. Its edge is notched."},{"id":"p4","n":"Right atrium","x":14.97,"y":40.03,"tip":"Forms the right border of the heart. The superior vena cava opens into its upper end."},{"id":"p5","n":"Conus arteriosus (infundibulum)","x":48.01,"y":24.98,"tip":"The smooth funnel at the top of the right ventricle that leads up into the pulmonary trunk."},{"id":"p6","n":"Right ventricle","x":46.98,"y":52.48,"tip":"Makes up most of the front surface of the heart. Separated from the right atrium by the coronary sulcus."},{"id":"p7","n":"Left ventricle","x":78.99,"y":70.05,"tip":"Only a strip of it shows from the front, to the left of the anterior interventricular groove. It forms the apex."},{"id":"p8","n":"Anterior interventricular artery","x":69.33,"y":31.32,"tip":"Branch of the left coronary artery running down the groove between the two ventricles, with the great cardiac vein beside it. Gray calls it the anterior descending branch."},{"id":"p9","n":"Right coronary artery","x":21.5,"y":56.23,"tip":"Runs in the coronary sulcus between the right atrium and right ventricle."},{"id":"p10","n":"Left atrium","x":46.43,"y":5.35,"tip":"Lies mostly behind. From the front, only its upper part shows above and behind the pulmonary trunk."},{"id":"p11","n":"Apex","x":75.14,"y":94.35,"tip":"The tip of the heart, formed by the left ventricle. It points down, forward and to the left."}]},{"id":"lung-r","n":"Right lung, inner surface","view":"Mediastinal surface","img":"spimg/lung_r_med.webp","bg":"#ffffff","imgL":"spimg/lung_r_med_l.webp","w":1000,"h":1024,"src":"Gray, <i>Anatomy of the Human Body</i> (1918), fig. 972, &ldquo;Mediastinal surface of right lung&rdquo;. Public domain. Printed labels removed for Test me and Spotter.","links":["rsp-rlung"],"pins":[{"id":"p0","n":"Apex","x":48.0,"y":9.77,"tip":"The top of the lung. It rises into the root of the neck, above the medial end of the clavicle."},{"id":"p1","n":"Groove for brachiocephalic trunk","x":40.8,"y":12.11,"tip":"Near the apex. Gray calls this the innominate artery."},{"id":"p2","n":"Groove for superior vena cava","x":33.0,"y":23.05,"tip":"Runs down in front of the hilum, above the cardiac impression."},{"id":"p3","n":"Groove for azygos vein","x":57.0,"y":30.86,"tip":"Arches over the top of the hilum from behind to join the superior vena cava. A classic sign that this is the right lung."},{"id":"p4","n":"Superior lobar (eparterial) bronchus","x":53.6,"y":37.7,"tip":"The right superior lobar bronchus. It is the only bronchus above the pulmonary artery at the hilum, so it marks a right lung."},{"id":"p5","n":"Pulmonary artery","x":49.2,"y":41.8,"tip":"At the hilum, between the eparterial bronchus above and the rest of the bronchus below."},{"id":"p6","n":"Hyparterial bronchus","x":56.8,"y":45.31,"tip":"The rest of the right bronchus, below the pulmonary artery."},{"id":"p7","n":"Pulmonary veins","x":59.6,"y":54.88,"tip":"The lowest structures at the hilum."},{"id":"p8","n":"Groove for oesophagus","x":66.6,"y":58.2,"tip":"A shallow vertical groove behind the hilum and the pulmonary ligament."},{"id":"p9","n":"Pulmonary ligament","x":62.0,"y":76.17,"tip":"The fold of pleura that hangs down from the hilum."},{"id":"p10","n":"Cardiac impression","x":39.0,"y":55.66,"tip":"The hollow in front of the hilum where the heart sits. It is shallower on the right lung than on the left."},{"id":"p11","n":"Base (diaphragmatic surface)","x":51.0,"y":86.91,"tip":"The concave lower surface. It sits on the right dome of the diaphragm."}]},{"id":"lung-l","n":"Left lung, inner surface","view":"Mediastinal surface","img":"spimg/lung_l_med.webp","bg":"#ffffff","imgL":"spimg/lung_l_med_l.webp","w":1000,"h":992,"src":"Gray, <i>Anatomy of the Human Body</i> (1918), fig. 973, &ldquo;Mediastinal surface of left lung&rdquo;. Public domain. Printed labels removed for Test me and Spotter.","links":["rsp-llung"],"pins":[{"id":"p0","n":"Apex","x":46.0,"y":8.06,"tip":"The top of the lung. It rises into the root of the neck."},{"id":"p1","n":"Groove for left subclavian artery","x":54.4,"y":10.48,"tip":"Runs up near the apex, behind the groove for the left brachiocephalic vein."},{"id":"p2","n":"Groove for left brachiocephalic vein","x":60.4,"y":15.12,"tip":"Near the apex, in front of the subclavian groove. Gray calls it the innominate vein."},{"id":"p3","n":"Groove for arch of aorta","x":45.6,"y":27.82,"tip":"Arches over the top of the hilum. A classic sign that this is the left lung."},{"id":"p4","n":"Groove for descending aorta","x":36.4,"y":50.4,"tip":"Carries on from the arch groove and runs down behind the hilum."},{"id":"p5","n":"Pulmonary artery","x":48.0,"y":36.29,"tip":"The highest structure at the left hilum. There is no bronchus above it on the left."},{"id":"p6","n":"Left main bronchus","x":42.4,"y":43.75,"tip":"Behind and below the pulmonary artery at the hilum."},{"id":"p7","n":"Pulmonary veins","x":49.4,"y":42.94,"tip":"In front of and below the bronchus at the hilum."},{"id":"p8","n":"Cardiac impression","x":59.0,"y":54.03,"tip":"The hollow where the heart sits. Deeper on the left lung than on the right."},{"id":"p9","n":"Cardiac notch","x":72.0,"y":60.48,"tip":"A notch in the front border of the left lung where the heart pushes out to the left."},{"id":"p10","n":"Pulmonary ligament","x":38.0,"y":70.97,"tip":"The fold of pleura that hangs down from the hilum."},{"id":"p11","n":"Base (diaphragmatic surface)","x":48.0,"y":88.71,"tip":"The concave lower surface. It sits on the left dome of the diaphragm."}]},{"id":"diaphragm","n":"Diaphragm, from below","view":"Abdominal surface, seen from below","img":"spimg/dia_inf.webp","bg":"#ede8d2","imgL":"spimg/dia_inf_l.webp","w":1194,"h":998,"src":"Gray, <i>Anatomy of the Human Body</i> (1918), fig. 391, &ldquo;The diaphragm. Under surface&rdquo;. Public domain. Printed labels removed for Test me and Spotter.","links":["mu:diaphragm","Diaphragm"],"pins":[{"id":"p0","n":"Central tendon","x":50.25,"y":25.24,"tip":"The tendon in the middle where all the muscle fibres insert. It has three leaflets: middle, right and left."},{"id":"p1","n":"Caval opening","x":40.5,"y":32.87,"tip":"In the central tendon, right of the midline, at about T8. The inferior vena cava passes through."},{"id":"p2","n":"Oesophageal hiatus","x":50.75,"y":41.47,"tip":"In the muscle of the right crus, at about T10. The oesophagus and both vagal trunks pass through."},{"id":"p3","n":"Aortic hiatus","x":47.49,"y":57.39,"tip":"Behind the diaphragm, between the crura, at about T12. The aorta, thoracic duct and often the azygos vein pass through."},{"id":"p4","n":"Right crus","x":42.01,"y":75.12,"tip":"Arises from the bodies of L1 to L3. Larger and longer than the left. In this view from below, it is on the left of the picture."},{"id":"p5","n":"Left crus","x":49.15,"y":75.12,"tip":"Arises from the bodies of L1 and L2."},{"id":"p6","n":"Medial arcuate ligament","x":32.66,"y":69.11,"tip":"Arches over the top of psoas major, from the side of the body of L1 (or L2) to the front of the L1 transverse process. Gray calls it the medial lumbocostal arch."},{"id":"p7","n":"Lateral arcuate ligament","x":23.12,"y":83.53,"tip":"Arches over quadratus lumborum, from the L1 transverse process to the 12th rib. Gray calls it the lateral lumbocostal arch."},{"id":"p8","n":"Psoas major","x":59.3,"y":84.74,"tip":"Passes down behind the medial arcuate ligament."},{"id":"p9","n":"Quadratus lumborum","x":70.35,"y":84.74,"tip":"Passes down behind the lateral arcuate ligament."},{"id":"p10","n":"Costal part","x":13.07,"y":48.08,"tip":"Muscle fibres arising from the inner surfaces of the lower six costal cartilages and ribs."},{"id":"p11","n":"Xiphoid process","x":46.98,"y":7.75,"tip":"The sternal part of the diaphragm arises from the back of the xiphoid process."}]}];
+var SP={spec:null,mode:'learn',sel:null,rev:{},zoom:1,q:null,timed:false};
+function spE(s){return blE(s)}
+function spGet(id){return SP_SPEC.filter(function(s){return s.id===id})[0]||null}
+function spOpen(spec,pin){
+  var o=document.getElementById('sp');if(!o)return;
+  o.hidden=false;document.body.style.overflow='hidden';
+  if(spec&&spGet(spec)){SP.spec=spec;SP.sel=pin||null;SP.mode='learn';SP.q=null;SP.rev={};SP.zoom=1}
+  spRender();o.scrollTop=0;
+}
+function spClose(){var o=document.getElementById('sp');if(!o)return;spStopTimer();o.hidden=true;document.body.style.overflow=''}
+function spShuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function spRender(){
+  var b=document.getElementById('spbody');if(!b)return;
+  document.querySelectorAll('#sptabs button').forEach(function(x){x.classList.toggle('on',x.dataset.m===SP.mode)});
+  document.getElementById('sptabs').hidden=!SP.spec;
+  b.innerHTML=SP.spec?spSpecHTML():spListHTML();
+}
+function spListHTML(){
+  if(!SP_SPEC.length)return '<p class="muted">Specimens are on their way.</p>';
+  var h='<p class="sp-intro">Real-looking specimens to practise spotting, like the stations in the dissection room. Pick one, learn the pins, then test yourself.</p><div class="sp-grid">';
+  SP_SPEC.forEach(function(s){
+    h+='<button class="sp-tile" data-sp="spec" data-id="'+s.id+'"><span class="sp-th" style="background:'+(s.bg||'#f3efe6')+'"><img src="'+s.img+'" alt="" loading="lazy" width="'+s.w+'" height="'+s.h+'"></span><b>'+spE(s.n)+'</b><span class="muted">'+s.pins.length+' pins &middot; '+spE(s.view)+'</span></button>';
+  });
+  h+='</div><p class="sp-src">Plates from Gray&rsquo;s <i>Anatomy of the Human Body</i> (1918), drawn from real dissected specimens. Public domain. Learn shows Gray&rsquo;s own labels, which use some old names; the pins use today&rsquo;s.</p>';
+  return h;
+}
+function spPinsHTML(s,opt){
+  opt=opt||{};
+  return s.pins.map(function(p,i){
+    if(opt.only&&opt.only!==p.id)return '';
+    var c='sp-pin';if(SP.sel===p.id)c+=' on';if(opt.only)c+=' q';
+    if(opt.res)c+=opt.res==='ok'?' ok':' bad';
+    var lab=opt.only?'?':String(i+1);
+    var nm=SP.mode==='learn'?p.n:('Pin '+(i+1));
+    return '<button class="'+c+'" style="left:'+p.x+'%;top:'+p.y+'%" data-sp="pin" data-id="'+p.id+'" aria-label="'+spE(nm)+'">'+lab+'</button>';
+  }).join('');
+}
+function spStageHTML(s,opt){
+  opt=opt||{};
+  return '<div class="sp-stage" style="background:'+(s.bg||'#f3efe6')+'"><div class="sp-scroll" id="spscroll"><div class="sp-imgw" style="width:calc(min(100%,calc(var(--sp-mh) * '+(s.w/s.h).toFixed(4)+')) * '+SP.zoom+')"><img src="'+(SP.mode==='learn'&&!opt.only&&s.imgL?s.imgL:s.img)+'" alt="'+spE(s.n)+'" width="'+s.w+'" height="'+s.h+'" draggable="false">'+spPinsHTML(s,opt)+'</div></div>'+
+    '<div class="bl-zoom sp-zoom"><button data-sp="zin" aria-label="Zoom in">+</button><button data-sp="zout" aria-label="Zoom out">&minus;</button></div></div>';
+}
+function spSpecHTML(){
+  var s=spGet(SP.spec),h='';
+  h+='<div class="sp-head"><button class="btn ghost small" data-sp="list">&larr; All specimens</button><div><h3>'+spE(s.n)+'</h3><p class="muted">'+spE(s.view)+'</p></div></div>';
+  if(SP.mode==='spot')return h+spSpotHTML(s);
+  h+='<div class="sp-grid2"><div>'+spStageHTML(s)+'</div><div class="sp-side">';
+  var p=SP.sel?s.pins.filter(function(x){return x.id===SP.sel})[0]:null,i=p?s.pins.indexOf(p):-1;
+  if(SP.mode==='learn'){
+    h+=p?'<div class="sp-card"><p class="eyebrow">Pin '+(i+1)+'</p><h4>'+spE(p.n)+'</h4><p>'+spE(p.tip)+'</p></div>':'<div class="sp-card"><p class="muted">Tap a pin, or a name below.</p></div>';
+    h+='<ol class="sp-list">'+s.pins.map(function(x,j){return '<li><button data-sp="pin" data-id="'+x.id+'"'+(SP.sel===x.id?' class="on"':'')+'><span class="sp-n">'+(j+1)+'</span>'+spE(x.n)+'</button></li>'}).join('')+'</ol>';
+  }else{
+    var nRev=s.pins.filter(function(x){return SP.rev[x.id]}).length;
+    h+=p?'<div class="sp-card"><p class="eyebrow">Pin '+(i+1)+'</p>'+(SP.rev[p.id]?'<h4>'+spE(p.n)+'</h4><p>'+spE(p.tip)+'</p>':'<h4>What is this?</h4><p class="muted">Say it out loud, then reveal.</p><button class="btn small" data-sp="reveal">Reveal</button>')+'</div>':'<div class="sp-card"><p class="muted">Tap a pin and name it before you reveal.</p></div>';
+    h+='<div class="sp-row"><button class="btn small ghost" data-sp="next">Next pin I haven&rsquo;t revealed</button><button class="btn small ghost" data-sp="hideall">Hide all again</button></div><p class="muted sp-cnt">'+nRev+' of '+s.pins.length+' revealed</p>';
+    h+='<ol class="sp-list">'+s.pins.map(function(x,j){return '<li><button data-sp="pin" data-id="'+x.id+'"'+(SP.sel===x.id?' class="on"':'')+'><span class="sp-n">'+(j+1)+'</span>'+(SP.rev[x.id]?spE(x.n):'<span class="muted">Hidden</span>')+'</button></li>'}).join('')+'</ol>';
+  }
+  return h+'<p class="sp-src">'+s.src+'</p></div></div>';
+}
+/* ----- Spotter: one pin at a time, pick the name ----- */
+function spOptsFor(s,p){
+  var pool=s.pins.filter(function(x){return x.id!==p.id&&x.n!==p.n}).map(function(x){return x.n});
+  if(pool.length<3)SP_SPEC.forEach(function(o){if(o.id!==s.id)o.pins.forEach(function(x){if(x.n!==p.n&&pool.indexOf(x.n)<0)pool.push(x.n)})});
+  var w=spShuf(pool).slice(0,3);return spShuf(w.concat([p.n]));
+}
+function spSpotStart(ids){
+  SP.zoom=1;
+  var s=spGet(SP.spec);ids=ids||spShuf(s.pins.map(function(p){return p.id}));
+  SP.q={ids:ids,i:0,score:0,missed:[],pick:null,opts:null,left:0,done:false};spSpotSet();
+}
+function spSpotSet(){
+  var Q=SP.q,s=spGet(SP.spec),p=s.pins.filter(function(x){return x.id===Q.ids[Q.i]})[0];
+  Q.opts=spOptsFor(s,p);Q.pick=null;SP.sel=p.id;spStopTimer();
+  if(SP.timed){Q.left=45;SP.tm=setInterval(function(){Q.left--;var t=document.getElementById('sptime');if(t)t.textContent=Q.left+' s';if(Q.left<=0){spStopTimer();spSpotPick(-1)}},1000)}
+}
+function spStopTimer(){if(SP.tm){clearInterval(SP.tm);SP.tm=null}}
+function spSpotPick(i){
+  var Q=SP.q;if(!Q||Q.pick!==null)return;spStopTimer();
+  var s=spGet(SP.spec),p=s.pins.filter(function(x){return x.id===Q.ids[Q.i]})[0];
+  Q.pick=i;var ok=i>=0&&Q.opts[i]===p.n;if(ok)Q.score++;else Q.missed.push(p.id);
+  spRender();
+  var fb=document.querySelector('#sp .ex-fb');if(fb&&fb.getBoundingClientRect().bottom>window.innerHeight)try{fb.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}catch(x){}
+}
+function spSpotHTML(s){
+  var Q=SP.q,h='';
+  if(!Q){
+    return h+'<div class="sp-card sp-start"><h4>Spotter</h4><p>One pin at a time, like a station in the dissection room. Pick the right name from four.</p>'+
+      '<label class="check"><input type="checkbox" data-sp="timed"'+(SP.timed?' checked':'')+'> Timed (45 seconds a pin)</label>'+
+      '<button class="btn" data-sp="spstart">Start ('+s.pins.length+' pins)</button></div>';
+  }
+  if(Q.done){
+    h+='<div class="sp-card sp-start"><h4>'+Q.score+' out of '+Q.ids.length+'</h4>';
+    if(Q.missed.length){h+='<p>You missed:</p><ul class="sp-miss">'+Q.missed.map(function(id){var p=s.pins.filter(function(x){return x.id===id})[0];return '<li><b>'+spE(p.n)+'</b> &middot; '+spE(p.tip)+'</li>'}).join('')+'</ul><button class="btn" data-sp="spretry">Try the missed ones again</button> '}
+    else h+='<p>Every pin right.</p>';
+    return h+'<button class="btn ghost" data-sp="spagain">Start over</button> <button class="btn ghost" data-sp="spend">Back to learning</button></div>';
+  }
+  var p=s.pins.filter(function(x){return x.id===Q.ids[Q.i]})[0],shown=Q.pick!==null,ok=shown&&Q.pick>=0&&Q.opts[Q.pick]===p.n;
+  h+='<div class="sp-qbar"><span>Pin '+(Q.i+1)+' of '+Q.ids.length+'</span>'+(SP.timed&&!shown?'<span id="sptime" class="sp-time">'+Q.left+' s</span>':'')+'<span>Score '+Q.score+'</span></div>';
+  h+='<div class="sp-grid2"><div>'+spStageHTML(s,{only:p.id,res:shown?(ok?'ok':'bad'):null})+'</div><div class="sp-side"><p class="sp-qs">What is the structure marked <b>?</b></p><div class="ex-opts">';
+  Q.opts.forEach(function(o,i){var c='ex-opt';if(shown){if(o===p.n)c+=' ok';else if(i===Q.pick)c+=' bad'}h+='<button class="'+c+'" data-sp="spick" data-i="'+i+'"'+(shown?' disabled':'')+'><b>'+'ABCD'[i]+'</b><span>'+spE(o)+'</span></button>'});
+  h+='</div>';
+  if(shown)h+='<div class="ex-fb"><b>'+(ok?'Correct.':(Q.pick<0?'Out of time. ':'Not quite. ')+'It is the '+spE(p.n.charAt(0).toLowerCase()+p.n.slice(1))+'.')+'</b> '+spE(p.tip)+'</div><button class="btn" data-sp="spnext">'+(Q.i+1<Q.ids.length?'Next pin':'See my score')+'</button>';
+  return h+'</div></div>';
+}
+function spAct(e){
+  var el=e.target.closest&&e.target.closest('[data-sp]');if(!el)return;
+  var a=el.dataset.sp,d=el.dataset,s=SP.spec?spGet(SP.spec):null;
+  switch(a){
+    case 'close':spClose();return;
+    case 'go':spOpen(d.s);return;
+    case 'list':spStopTimer();SP.spec=null;SP.q=null;SP.sel=null;break;
+    case 'spec':SP.spec=d.id;SP.mode='learn';SP.sel=null;SP.rev={};SP.q=null;SP.zoom=1;break;
+    case 'mode':spStopTimer();SP.mode=d.m;SP.q=null;SP.sel=null;SP.zoom=1;break;
+    case 'pin':if(SP.mode==='spot')return;SP.sel=d.id;break;
+    case 'reveal':if(SP.sel)SP.rev[SP.sel]=1;break;
+    case 'hideall':SP.rev={};SP.sel=null;break;
+    case 'next':{var left=s.pins.filter(function(p){return !SP.rev[p.id]&&p.id!==SP.sel});if(!left.length)left=s.pins.filter(function(p){return !SP.rev[p.id]});SP.sel=left.length?left[Math.floor(Math.random()*left.length)].id:null;break}
+    case 'zin':SP.zoom=Math.min(3,SP.zoom+.5);break;
+    case 'zout':SP.zoom=Math.max(1,SP.zoom-.5);break;
+    case 'timed':SP.timed=el.checked;return;
+    case 'spstart':spSpotStart();break;
+    case 'spick':spSpotPick(parseInt(d.i,10));return;
+    case 'spnext':{var Q=SP.q;if(Q.i+1>=Q.ids.length){Q.done=true;SP.sel=null}else{Q.i++;spSpotSet()}break}
+    case 'spretry':spSpotStart(spShuf(SP.q.missed));break;
+    case 'spagain':spSpotStart();break;
+    case 'spend':SP.q=null;SP.mode='learn';SP.sel=null;break;
+    default:return;
+  }
+  var sc=document.getElementById('spscroll'),pos=sc?[sc.scrollLeft,sc.scrollTop]:null;
+  spRender();
+  if(pos&&(a==='pin'||a==='reveal'||a==='next')){var n=document.getElementById('spscroll');if(n){n.scrollLeft=pos[0];n.scrollTop=pos[1]}}
+  if(a==='pin'||a==='next'){var pe=document.querySelector('#sp .sp-pin.on');if(pe&&SP.zoom>1&&a==='next')pe.scrollIntoView({block:'center',inline:'center'})}
+  if((a==='pin'||a==='next')&&el.classList.contains('sp-pin')){var cd=document.querySelector('#sp .sp-card');if(cd){var r=cd.getBoundingClientRect();if(r.top>window.innerHeight-90)try{cd.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}catch(x){}}}
+}
+document.addEventListener('click',spAct);
+document.addEventListener('change',function(e){if(e.target&&e.target.dataset&&e.target.dataset.sp==='timed')SP.timed=e.target.checked});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var o=document.getElementById('sp');if(o&&!o.hidden)spClose()}});
+/* which specimen shows a 3D structure or muscle "for real" */
+function spMini(o){var s=spGet(o.s);if(!s)return '';var p=s.pins.filter(function(x){return x.id===o.p})[0];return '<div class="sp-stage" style="background:'+(s.bg||'#f3efe6')+'"><div class="sp-imgw" style="width:min(100%,calc(var(--sp-mh) * '+(s.w/s.h).toFixed(4)+'))"><img src="'+s.img+'" alt="Specimen image" width="'+s.w+'" height="'+s.h+'"><span class="sp-pin q" style="left:'+p.x+'%;top:'+p.y+'%" aria-hidden="true">?</span></div></div>'}
+function spFor(id){var r=null;SP_SPEC.forEach(function(s){if(!r&&s.links&&s.links.indexOf(id)>=0)r=s.id});return r}
 /* ---------- 3D viewer: Find a structure (Nov 2026) ----------
    models/find.json lists every structure in the layer packs as [id, name, layer], so
    a buried part (diaphragm, deep muscles, nerves) can be found before its pack loads. */
@@ -3838,6 +4038,7 @@ function v3LxCard(e){
     if(RM.on&&e.sys==='mu'&&e.gk&&!V3.iso&&(RM.attIdx?rmAttHas(e.gk):true))body+='<button class="btn small ghost" data-v3="att">'+(RM.att.on?'Hide attachments':'Show attachments')+'</button>'+(RM.att.on?'<p class="v3att"><span><i class="o"></i>origin</span><span><i class="e"></i>insertion</span><span>approximate, from the 3D model</span></p>':'');
     if(e.sys==='mu'&&ml)body+=mlHook(ml.n);
     if(e.sys==='mu')body+=mnBlock(ml?ml.n:(e.gk||e.n));
+    var spx=spFor(String(e.id).replace(/\.(l|r)$/,''))||(ml?spFor(ml.n):null);if(spx)body+='<button class="btn small ghost" data-v3="spot" data-s="'+spx+'">See it for real</button>';
     body+='<p class="v3sch">'+(RM.on?'Drawn from a real model (adult male). Bodies vary.':'Schematic drawing, not to scale.')+'</p>';
   }
   el.innerHTML='<button class="v3x" data-v3="clear" aria-label="Dismiss">×</button>'+head+body;
@@ -4384,6 +4585,7 @@ function rmCredits(){
   '<ul><li><b>Henry Gray</b>, <i>Anatomy of the Human Body</i>, 20th edition, edited by Warren H. Lewis (Lea &amp; Febiger, 1918).</li>'+
   '<li><b>Carl Toldt</b>, <i>An Atlas of Human Anatomy for Students and Physicians</i>, osteology section, translated by M. Eden Paul (Rebman Company, New York).</li>'+
   '<li><b>Werner Spalteholz</b>, <i>Hand-Atlas of Human Anatomy</i>, volume 1: bones, joints, ligaments, edited and translated by Lewellys F. Barker (J. B. Lippincott).</li></ul>';
+  h+='<h3 class="cr-h">Spotter lab plates</h3><p>The heart (fig. 492), lungs (figs. 972 and 973) and diaphragm (fig. 391) are from Gray&rsquo;s <i>Anatomy of the Human Body</i> (1918), which is in the public domain. The printed labels were removed for Test me and Spotter, and the pins were added on top. The lung plates were downloaded from Wikimedia Commons.</p>';
   if(RM.site){
     h+='<h3 class="cr-h">3D models</h3><p>The 3D anatomy is built on open models made by other people. Thank you to everyone who made them and shared them freely.</p>'+
     '<ul><li><b>Z-Anatomy</b> &ndash; the libre 3D atlas of anatomy (Gauthier Kervyn, Marcin Zielinski), CC BY-SA 4.0. <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noopener">Source</a></li>'+
@@ -9184,7 +9386,7 @@ function mlCard(m){
     h+='<div class="ml-b"><dl class="ml-dl">'+mlField(m,'o','Origin',m.o)+mlField(m,'i','Insertion',m.i)+mlField(m,'nv','Nerve supply',m.nv+(m.rt&&!/^(V3|VII|V3 and VII)$/.test(m.rt)?' ('+m.rt+')':''))+mlField(m,'a','Action',m.a)+mlField(m,'ar','Blood supply',m.ar)+'</dl>';
     var allRev=!ML.cover||['o','i','nv','a','ar'].every(function(k){return ML.rev[m.id+':'+k]});
     if(m.note&&allRev)h+='<p class="ml-nt">'+mlE(m.note)+'</p>';
-    h+=mlHook(m.n)+mnBlock(m.n);
+    h+=mlHook(m.n)+(spFor(m.n)?'<p><button class="btn small ghost" data-sp="go" data-s="'+spFor(m.n)+'">See it for real in the Spotter lab</button></p>':'')+mnBlock(m.n);
     h+='</div>';
   }
   return h+'</div>';
@@ -10284,6 +10486,7 @@ var TUTTIPS={
   bl:{t:'#blbq',h:'Pick a bone, then a mode',p:'Search for a bone. Learn shows every landmark, Study hides the names so you recall them, and Test quizzes you.',g:'bl'},
   jl:{t:'[data-jl="tab"][data-t="moves"]',h:'Start at the top',p:'Work left to right: classes, synovial types, real joints. Movements animates each one, and Quiz tests you.',g:'jl'},
   ml:{t:'#mlf',h:'Find a muscle fast',p:'Filter by name, nerve or attachment. Turn on “Cover the answers” to test yourself before you look.',g:'ml'},
+  sp:{t:'#spbody .sp-tile',h:'Learn, then test',p:'Pick a specimen. Learn shows every name, Test me hides them, and Spotter asks one pin at a time like a dissection room station.',g:'sp'},
   cl:{t:'[data-cl="tab"][data-t="where"]',h:'Three types, then where',p:'Learn hyaline, elastic and fibrocartilage, then see where each one is in the body. Quiz is the last tab.',g:'cl'},
   mi:{t:'[data-mi="bmode"][data-m="cmp"]',h:'Compare side by side',p:'Pick a tissue along the top. “Compare all” puts the blood cells next to each other, which is how you will see them in exams.',g:'mi'},
   fc:{t:'[data-fc="open"]',h:'Ready-made or your own',p:'Open a ready-made deck or make your own. Cards you find hard come back sooner. You can also send a deck to Anki.',g:'fc'},
@@ -10332,7 +10535,7 @@ document.addEventListener('click',function(e){var c=TUTTIP.cur;if(c&&c.tg&&c.tg.
 document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var w=document.getElementById('tutw');if(w&&!w.hidden){e.stopPropagation();tutWelcomeDone();return}if(TUTTIP.cur)tutTipClose()},true);
 function tutScreen(){
   var vis=function(id){var e=document.getElementById(id);return e&&!e.hidden&&tutVisible(e)};
-  var o=[['v3','v3'],['bz','bz'],['ex','ex'],['fc','fc'],['bl','bl'],['jl','jl'],['ml','ml'],['cl','cl'],['mi','mi']];
+  var o=[['v3','v3'],['bz','bz'],['ex','ex'],['fc','fc'],['sp','sp'],['bl','bl'],['jl','jl'],['ml','ml'],['cl','cl'],['mi','mi']];
   for(var i=0;i<o.length;i++)if(vis(o[i][0]))return o[i][1];
   if(vis('hub'))return 'hub';
   return 'main';
@@ -10341,7 +10544,7 @@ function tutScreen(){
 function tutOnOpen(k){setTimeout(function(){if(tutScreen()===k)tutTipFor(k)},650)}
 (function(){
   var wrap=function(name,k){try{var f=eval(name);if(typeof f!=='function')return;var g=function(){tutTipClose();var r=f.apply(this,arguments);tutOnOpen(k);return r};eval(name+'=g')}catch(e){}};
-  wrap('blOpen','bl');wrap('jlOpen','jl');wrap('mlOpen','ml');wrap('clOpen','cl');wrap('miOpen','mi');wrap('fcOpen','fc');wrap('exOpen','ex');wrap('v3Open','v3');wrap('bzOpen','bz');
+  wrap('blOpen','bl');wrap('jlOpen','jl');wrap('mlOpen','ml');wrap('clOpen','cl');wrap('miOpen','mi');wrap('fcOpen','fc');wrap('exOpen','ex');wrap('v3Open','v3');wrap('bzOpen','bz');wrap('spOpen','sp');
   wrap('hubClose','main');wrap('hubOpen','hub');
 })();
 
@@ -10361,6 +10564,7 @@ var TUTG=[
   ['jl','Joint lab','Joint classes, the six synovial types, real joints with their ligaments, and every movement animated.','jl'],
   ['ml','Muscle lab','Origin, insertion, nerve and action for every muscle, plus muscles by nerve and nerve injuries. Add your own mnemonic to any muscle.','ml'],
   ['cl','Cartilage lab','The three types of cartilage, where each is found, its zones and the clinical links.','cl'],
+  ['sp','Spotter lab','Real-looking specimens (heart, lungs, diaphragm) drawn from real dissected specimens in Gray’s Anatomy (1918). Learn the pins, then Test me hides the names, and Spotter asks one pin at a time like a dissection room station. Organ cards in 3D have a See it for real button.','sp'],
   ['mi','Microanatomy lab','Blood cells, epithelia, connective tissue, muscle tissue and stains. Add your own photos from practicals.','mi']]],
  ['test','Test yourself',[
   ['ex','Exam practice','Single-best-answer papers in the style of your exams. Exam mode marks you at the end; Practice explains each answer straight away. Missed questions go into your review queue.','ex'],
@@ -10382,7 +10586,7 @@ var TUTG=[
   ['tour','See the welcome again','Replays the three welcome steps from the start.','tour'],
   ['tips','Show the tips again','Brings back the one-line tip on each screen.','tips']]]
 ];
-var TUTKW={find:'look up lookup',review:'spaced repetition revise revision due wrong mistakes',v3:'3d three model rotate zoom layers organs nerves vessels',v3test:'3d test me quiz hide names labels self test reveal show names',v3find:'3d search find locate where is missing hidden buried deep organ',v3mu:'3d hide isolate attachments origin insertion action animation movement',figure:'2d diagram',bl:'bones landmarks atlas drawings study test',jl:'joints ligaments synovial movements animation',ml:'muscles nerves origin insertion action innervation',cl:'cartilage hyaline elastic fibrocartilage',mi:'histology micro cells blood epithelium tissue photos slides',ex:'exam paper sba mcq questions timed mock',fc:'flashcards cards anki decks',recall:'active recall hide answers cover test yourself',bz:'blurt write recall',quiz:'quiz test',streak:'streak badges days',bodymap:'progress regions weak',mn:'mnemonics memory',save:'data storage saved delete lost account login',backup:'backup restore transfer move phone ipad sync device',install:'install app home screen pwa icon',offline:'offline no signal internet wifi tube',fb:'feedback bug error report contact email',tour:'welcome intro tutorial start',tips:'tips hints'};
+var TUTKW={sp:'spotter spot real photo image dissection cadaver specimen heart lung lungs diaphragm station',find:'look up lookup',review:'spaced repetition revise revision due wrong mistakes',v3:'3d three model rotate zoom layers organs nerves vessels',v3test:'3d test me quiz hide names labels self test reveal show names',v3find:'3d search find locate where is missing hidden buried deep organ',v3mu:'3d hide isolate attachments origin insertion action animation movement',figure:'2d diagram',bl:'bones landmarks atlas drawings study test',jl:'joints ligaments synovial movements animation',ml:'muscles nerves origin insertion action innervation',cl:'cartilage hyaline elastic fibrocartilage',mi:'histology micro cells blood epithelium tissue photos slides',ex:'exam paper sba mcq questions timed mock',fc:'flashcards cards anki decks',recall:'active recall hide answers cover test yourself',bz:'blurt write recall',quiz:'quiz test',streak:'streak badges days',bodymap:'progress regions weak',mn:'mnemonics memory',save:'data storage saved delete lost account login',backup:'backup restore transfer move phone ipad sync device',install:'install app home screen pwa icon',offline:'offline no signal internet wifi tube',fb:'feedback bug error report contact email',tour:'welcome intro tutorial start',tips:'tips hints'};
 var TUTGS={q:'',open:{}};
 function tutInstallText(){
   if(tutStandalone())return 'Osteon is already on your Home Screen. It opens full screen like an app.';
@@ -10419,7 +10623,7 @@ function tutGuide(open,focusId){
 function tutGuideRefresh(){var b=document.getElementById('tutgb');if(!b)return;var tmp=document.createElement('div');tmp.innerHTML=tutGuideHTML();var nb=tmp.querySelector('#tutgb');b.innerHTML=nb.innerHTML}
 document.addEventListener('input',function(e){if(e.target&&e.target.id==='tutgq'){TUTGS.q=e.target.value;tutGuideRefresh()}});
 function tutCloseAll(){
-  ['bl','jl','ml','cl','mi'].forEach(function(k){var e=document.getElementById(k);if(e&&!e.hidden&&tutVisible(e))try{eval(k+'Close()')}catch(x){}});
+  ['bl','jl','ml','cl','mi','sp'].forEach(function(k){var e=document.getElementById(k);if(e&&!e.hidden&&tutVisible(e))try{eval(k+'Close()')}catch(x){}});
   try{if(document.getElementById('fc')&&!document.getElementById('fc').hidden)fcClose()}catch(x){}
   try{exClose()}catch(x){}
   try{if(V3.open)v3Close()}catch(x){}
@@ -10440,6 +10644,7 @@ function tutGo(a){
     case 'ml':tutCloseAll();mlOpen();break;
     case 'cl':tutCloseAll();clOpen();break;
     case 'mi':tutCloseAll();miOpen();break;
+    case 'sp':tutCloseAll();spOpen();break;
     case 'ex':tutCloseAll();exOpen();break;
     case 'fc':tutCloseAll();fcOpen();break;
     case 'bz':bzOpen();break;
@@ -10490,7 +10695,7 @@ try{console.log('%cOsteon · © 2026 Yusuf Butt. All rights reserved.','font:600
 function osLog(src,q,ok){try{stRecord(ok)}catch(e){}try{var L=JSON.parse(localStorage.getItem(OSLOG)||'[]');if(!Array.isArray(L))L=[];L.push({s:src,q:q,ok:ok?1:0,t:Date.now()});if(L.length>4000)L=L.slice(L.length-4000);localStorage.setItem(OSLOG,JSON.stringify(L))}catch(e){}}
 
 /* ---- feedback: opens a pre-filled email with screen and device info ---- */
-var OSMAIL='automations.by.yusuf@gmail.com',OSVER='Osteon V80';
+var OSMAIL='automations.by.yusuf@gmail.com',OSVER='Osteon V81';
 function osScreen(){
   var m={bl:'Bone lab',jl:'Joint lab',cl:'Cartilage lab',ml:'Muscle lab',mi:'Microanatomy lab',fc:'Flashcards',ex:'Exam practice',hub:'Home'},w='Home';
   ['bl','jl','cl','ml','mi','fc','ex'].forEach(function(id){var e=document.getElementById(id);if(e&&!e.hidden&&getComputedStyle(e).display!=='none'&&e.getBoundingClientRect().width>0)w=m[id]});
@@ -11307,6 +11512,7 @@ var EX={v:'home',topics:{},n:20,mode:'exam',timed:false,p:null,nav:false,rf:'all
 var EXLIVE='osteon-exam-live';
 function exLiveSave(){try{if(EX.p&&!EX.p.fin)localStorage.setItem(EXLIVE,JSON.stringify({p:EX.p,m:EX.mode}));else localStorage.removeItem(EXLIVE)}catch(e){}}
 (function(){try{var s=JSON.parse(localStorage.getItem(EXLIVE)||'null');if(s&&s.p&&Array.isArray(s.p.qs)&&s.p.qs.length&&!s.p.fin&&s.p.qs.every(function(q){return q&&Array.isArray(q.o)&&typeof q.a==='number'})){EX.p=s.p;EX.mode=s.m==='prac'?'prac':'exam'}}catch(e){}})();
+if(SP_SPEC.length)EX_TOPICS.splice(1,0,['spot','Spotter images']);
 EX_TOPICS.forEach(function(t){EX.topics[t[0]]=true});
 function exTopicName(k){var t=EX_TOPICS.filter(function(x){return x[0]===k})[0];return t?t[1]:k}
 function exCl(s){if(s==null)return '';if(Array.isArray(s))s=s.join(' ');var ent={'&amp;':'&','&nbsp;':' ','&rsquo;':'’','&middot;':'·','&rarr;':'→','&lt;':'<','&gt;':'>','&quot;':'"'};return String(s).replace(/<br\s*\/?>/gi,' ').replace(/<[^>]+>/g,'').replace(/&[a-z#0-9]+;/gi,function(m){return ent[m.toLowerCase()]||m}).replace(/\s+/g,' ').trim()}
@@ -11362,6 +11568,13 @@ function exGenImg(){
   }
   return null;
 }
+function exGenSpot(){
+  if(!SP_SPEC.length)return null;
+  var s=exPick(SP_SPEC),p=exPick(s.pins);
+  var wr=fcShuf(s.pins.filter(function(x){return x.n!==p.n}).map(function(x){return x.n})).slice(0,4);if(wr.length<4)return null;
+  var opts=fcShuf([p.n].concat(wr));
+  return {t:'spot',s:'This image shows the '+exLc(s.n)+' ('+s.view.charAt(0).toLowerCase()+s.view.slice(1)+'). Which structure is marked?',o:opts,a:opts.indexOf(p.n),c:p.n,w:wr,e:'It is the '+exLc(p.n)+'. '+exDot(p.tip),spot:{s:s.id,p:p.id}};
+}
 function exMus(){return ML_M.filter(function(m){return m.ng&&m.ng.length===1&&m.nv&&!/sometimes|variab|also|\bmay\b/i.test(m.nv)})}
 function exGenNerve(){
   var all=exMus();
@@ -11413,6 +11626,7 @@ function exBuild(){
   while(qs.length<EX.n&&guard++<EX.n*40&&miss<sel.length*3){
     var t=sel[k++%sel.length],q=null,hand=pools[t].length?pools[t].pop():null;
     if(t==='img')q=exGenImg();
+    else if(t==='spot')q=exGenSpot();
     else if(gens[t]&&(hand===null||Math.random()<.5)){q=exPick(gens[t])();if(q&&hand!==null)pools[t].push(hand)}
     else if(hand!==null)q=exFromRaw(EX_RAW[hand],hand);
     if(!q){miss++;continue}
@@ -11443,7 +11657,7 @@ function exTimer(){
 function exRecord(q){
   if(q.rec||q.pick<0)return;q.rec=1;var ok=q.pick===q.a;
   if(typeof osLog==='function')osLog('ex',q.s,ok);
-  if(!q.img&&typeof srsGrade==='function')srsGrade('ex',{q:q.s,a:q.c,w:q.w,why:q.e},ok);
+  if(!q.img&&!q.spot&&typeof srsGrade==='function')srsGrade('ex',{q:q.s,a:q.c,w:q.w,why:q.e},ok);
 }
 function exFinish(auto){
   var p=EX.p;if(!p||p.fin)return;
@@ -11480,6 +11694,7 @@ function exQHTML(){
   if(EX.nav){h+='<div class="ex-nav">'+p.qs.map(function(x,i){return '<button data-ex="goto" data-i="'+i+'" class="'+(x.pick>=0?'ans ':'')+(x.flag?'flag ':'')+(i===p.i?'cur':'')+'">'+(i+1)+'</button>'}).join('')+'</div>'}
   h+='<p class="ex-stem">'+blE(q.s)+'</p>';
   if(q.img)h+='<div class="ex-img">'+exSvg(q.img)+'</div>';
+  if(q.spot)h+='<div class="ex-img ex-spot">'+spMini(q.spot)+'</div>';
   h+='<p class="ex-hint">Select the most appropriate option.</p><div class="ex-opts">';
   q.o.forEach(function(o,i){var c='ex-opt';if(shown){if(i===q.a)c+=' ok';else if(i===q.pick)c+=' bad'}else if(i===q.pick)c+=' sel';h+='<button class="'+c+'" data-ex="pick" data-i="'+i+'"'+(shown?' disabled':'')+'><b>'+L[i]+'</b><span>'+blE(o)+'</span></button>'});
   h+='</div>';
@@ -11506,7 +11721,7 @@ function exRevHTML(){
   var p=EX.p,L='ABCDE',h='<div class="ex-wrap"><div class="ex-act" style="margin-top:0"><button class="chip'+(EX.rf==='all'?' on':'')+'" data-ex="review" data-f="all">All</button><button class="chip'+(EX.rf==='miss'?' on':'')+'" data-ex="review" data-f="miss">Missed</button><button class="chip" data-ex="results">Back to results</button></div>';
   p.qs.forEach(function(q,i){
     var ok=q.pick===q.a;if(EX.rf==='miss'&&ok)return;
-    h+='<div class="ex-rv"><span class="res '+(ok?'ok':'bad')+'">'+(ok?'Correct':(q.pick<0?'Not answered':'Incorrect'))+' &middot; Question '+(i+1)+'</span><p class="ex-stem" style="font-size:17px">'+blE(q.s)+'</p>'+(q.img?'<div class="ex-img">'+exSvg(q.img)+'</div>':'');
+    h+='<div class="ex-rv"><span class="res '+(ok?'ok':'bad')+'">'+(ok?'Correct':(q.pick<0?'Not answered':'Incorrect'))+' &middot; Question '+(i+1)+'</span><p class="ex-stem" style="font-size:17px">'+blE(q.s)+'</p>'+(q.img?'<div class="ex-img">'+exSvg(q.img)+'</div>':'')+(q.spot?'<div class="ex-img ex-spot">'+spMini(q.spot)+'</div>':'');
     h+='<p><b>Correct answer:</b> '+L[q.a]+'. '+blE(q.c)+'</p>';
     if(!ok&&q.pick>=0)h+='<p><b>You chose:</b> '+L[q.pick]+'. '+blE(q.o[q.pick])+'</p>';
     h+='<p class="muted">'+blE(q.e)+'</p></div>';
@@ -11528,7 +11743,8 @@ function exFlash(){
   var have={};d.cards.forEach(function(c){have[c.f]=1});var n=0;
   miss.forEach(function(q){
     var f,b,go=null;
-    if(q.img){var bn=BLB[q.img.b],l=bn.lm.filter(function(x){return x.id===q.img.l})[0];f=exCl(bn.name)+': '+exCl(l.n)+'. Where is it, and what attaches or articulates here?';b=exCl(l.t)+(l.why?'\n\nWhy: '+exDot(l.why):'');go=['bl',q.img.b,q.img.l]}
+    if(q.spot){var ss=spGet(q.spot.s),pp=ss&&ss.pins.filter(function(x){return x.id===q.spot.p})[0];f=exCl(ss.n)+': find the '+exLc(pp.n)+'. How do you recognise it?';b=exDot(pp.tip)}
+    else if(q.img){var bn=BLB[q.img.b],l=bn.lm.filter(function(x){return x.id===q.img.l})[0];f=exCl(bn.name)+': '+exCl(l.n)+'. Where is it, and what attaches or articulates here?';b=exCl(l.t)+(l.why?'\n\nWhy: '+exDot(l.why):'');go=['bl',q.img.b,q.img.l]}
     else{f=q.s;b=q.c+'\n\n'+q.e}
     if(have[f])return;have[f]=1;var c={id:fcId('c'),f:f,b:b,t:'exam-miss '+q.t};if(go)c.go=go;d.cards.push(c);n++;
   });
@@ -11953,6 +12169,7 @@ var HUBICON={
  cl:'<svg viewBox="0 0 48 48"><path d="M8 30c4-12 10-18 16-18s12 6 16 18"/><path d="M12 36c3-7 7-11 12-11s9 4 12 11"/></svg>',
  ex:'<svg viewBox="0 0 48 48"><rect x="11" y="8" width="26" height="32" rx="3"/><path d="M17 17h14M17 24h14M17 31h8"/><path d="M31 29l3 3 5-6"/></svg>',
  fc:'<svg viewBox="0 0 48 48"><rect x="12" y="15" width="26" height="20" rx="3"/><path d="M16 10h24a3 3 0 0 1 3 3v20"/><path d="M18 23h14M18 28h9"/></svg>',
+ sp:'<svg viewBox="0 0 48 48"><path d="M24 42s-12-11-12-21a12 12 0 0 1 24 0c0 10-12 21-12 21z"/><circle cx="24" cy="21" r="4.5"/></svg>',
  ml:'<svg viewBox="0 0 48 48"><path d="M10 34c0-10 8-20 20-22 4 8 2 18-6 24-4 3-10 3-14-2z"/><path d="M18 30c4-4 8-8 11-14"/></svg>'
 };
 /* Home scroll story (Batch 9): the live hero skeleton turns through four labs as Home scrolls */
@@ -11983,7 +12200,7 @@ function hubHome(){
     o+=stCard();
     o+=bmCard();
     o+='<div class="hub-tiles">';
-    [['main','Skeleton and muscles','Tap the figure, 2D and 3D, with quizzes',ITEMS.length+' structures'],['bl','Bone lab','Types, landmarks and tests',BLORDER.length+' bones'],['jl','Joint lab','Classes, types, ligaments, movements',JL_J.length+' joints'],['ml','Muscle lab','Origins, nerves, actions, injuries',ML_M.length+' muscles'],['cl','Cartilage lab','Types, zones, clinical',CL_LOC.length+' locations'],['mi','Microanatomy lab','Blood, epithelia, connective tissue, muscle',MI_QA.length+' questions'],['ex','Exam practice','Timed single-best-answer papers with image questions',EX_RAW.length+'+ questions'],['fc','Flashcards','Make your own or use premade decks, send to Anki',(fcCount()?fcCount()+' cards':'Start a deck')]].forEach(function(t){
+    [['main','Skeleton and muscles','Tap the figure, 2D and 3D, with quizzes',ITEMS.length+' structures'],['bl','Bone lab','Types, landmarks and tests',BLORDER.length+' bones'],['jl','Joint lab','Classes, types, ligaments, movements',JL_J.length+' joints'],['ml','Muscle lab','Origins, nerves, actions, injuries',ML_M.length+' muscles'],['cl','Cartilage lab','Types, zones, clinical',CL_LOC.length+' locations'],['mi','Microanatomy lab','Blood, epithelia, connective tissue, muscle',MI_QA.length+' questions']].concat(SP_SPEC.length?[['sp','Spotter lab','Real-looking specimens with pins, like the dissection room',SP_SPEC.length+' specimens']]:[]).concat([['ex','Exam practice','Timed single-best-answer papers with image questions',EX_RAW.length+'+ questions'],['fc','Flashcards','Make your own or use premade decks, send to Anki',(fcCount()?fcCount()+' cards':'Start a deck')]]).forEach(function(t){
       var art=t[0]==='main'?'<img class="oh-fig" src="img/hub-tile-skeleton.webp?v=1" alt="" loading="lazy">':t[0]==='mi'?'<svg class="oh-rings" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="96" stroke-dasharray="2 4"/><circle cx="100" cy="100" r="80"/><circle cx="100" cy="100" r="64" stroke-dasharray="2 4"/><circle cx="100" cy="100" r="48"/><circle cx="100" cy="100" r="32" stroke-dasharray="2 4"/></g><circle cx="100" cy="100" r="14" fill="currentColor" opacity=".45"/></svg>':t[0]==='fc'?'<span class="oh-deck" aria-hidden="true"><i></i><i></i><i>Origin?</i></span>':'';
       o+='<button class="hub-tile" data-hub="lab" data-lab="'+t[0]+'">'+art+'<span class="hub-ic">'+HUBICON[t[0]]+'</span><b>'+t[1]+'</b><span class="muted">'+t[2]+'</span><span class="hub-cnt">'+t[3]+'</span></button>'});
     o+='</div>';
@@ -12014,7 +12231,7 @@ document.addEventListener('click',function(e){
   var t=e.target.closest&&e.target.closest('[data-hub]');if(!t||!document.getElementById('hub').contains(t))return;
   var a=t.dataset.hub;
   if(a==='go'){hubGo(HUB.res[parseInt(t.dataset.i,10)].go)}
-  else if(a==='lab'){var l=t.dataset.lab;if(l==='main')hubClose();else if(l==='bl')blOpen();else if(l==='jl')jlOpen();else if(l==='ml')mlOpen();else if(l==='mi')miOpen();else if(l==='fc')fcOpen();else if(l==='ex')exOpen();else clOpen()}
+  else if(a==='lab'){var l=t.dataset.lab;if(l==='main')hubClose();else if(l==='bl')blOpen();else if(l==='jl')jlOpen();else if(l==='ml')mlOpen();else if(l==='mi')miOpen();else if(l==='fc')fcOpen();else if(l==='ex')exOpen();else if(l==='sp')spOpen();else clOpen()}
   else if(a==='v3'){if(typeof v3Open==='function')v3Open()}
   else if(a==='cont')hubResume(hubLast());
   else if(a==='review')hubStartReview();
